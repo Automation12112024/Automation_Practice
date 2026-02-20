@@ -5,6 +5,7 @@ public class Demo {
 		// TODO Auto-generated method stub
 		
 		int a=20;
+		int b=20;
 		
 		System.out.print(a);
 
