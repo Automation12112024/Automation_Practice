@@ -6,8 +6,9 @@ public class Demo {
 		
 		int a=20;
 		int b=20;
+		int z=10000;
 		
-		System.out.print(a);
+		System.out.print(z);
 
 	}
 
